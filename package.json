@@ -15,7 +15,9 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "node --check index.js && node --check app.js && node --check config/db.js && node --check models/User.js && node --check controllers/userController.js && node --check routes/userRoutes.js && node --check views/userView.js"
   },
   "dependencies": {
     "express": "^5.2.1",
